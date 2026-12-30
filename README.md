@@ -1,23 +1,10 @@
-# Databricks-coursera
+# Databricks course exercises
 
-## README
+Notebooks from the course *Databricks Data Engineer Associate: Practical Guide* (Packt, Coursera), completed in November 2026. These are course exercises, kept here as reference.
 
-Welcome to the companion repository for my **Databricks course on Coursera**!
+- **Demos 1 to 7:** DataFrames, PySpark and SQL, magic commands, loading and transforming data, reading query plans, repartition and coalesce
+- **Project 1:** retail sales in bronze, silver and gold tables
+- **DLT-pipeline:** a declarative pipeline on Walmart sales data
+- **Dashboards:** two Databricks dashboard files
 
-This repository contains **all the source code used in that course**, organized so you can follow along with each lesson, run the notebooks and scripts yourself, and experiment with the examples in your own Databricks workspace.
-
-### What you'll find here
-
-- **Notebooks** — the complete Databricks notebooks from the course lessons
-- **Scripts** — standalone code samples and utilities referenced in the lectures
-- **Data** — sample datasets and files used in the exercises
-- **Exercises** — starter and solution code for hands-on practice
-
-### How to use this repository
-
-1. Clone or download this repository.
-2. Import the notebooks into your Databricks workspace.
-3. Follow along with the corresponding course modules on Coursera.
-
-Happy learning!
-
+The course capstone is in [databricks-capstone-project](https://github.com/deeppunj/databricks-capstone-project).
